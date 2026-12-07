@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "5e54hWwfeaM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cfrok\\Desktop\\Anna-og-Camilla-PSD\\PrgData-07-CFJO-ANNAR\\MicroC\\microcc.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cfrok\\.nuget\\packages\\fsharp.core\\10.1.201\\fsharp.core.10.1.201.nupkg.sha512",
+    "C:\\Users\\cfrok\\.nuget\\packages\\fslexyacc\\11.3.0\\fslexyacc.11.3.0.nupkg.sha512",
+    "C:\\Users\\cfrok\\.nuget\\packages\\fslexyacc.runtime\\11.3.0\\fslexyacc.runtime.11.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,32 @@
+11.1.i
+Continuations.fs linje 1-8
+
+11.1.ii
+linje 11-15
+hvis vi kalder med denne: lenc xs (fun v -> 2*v), bliver længden ganget med 2.
+
+11.1.iii
+Se vores besvarelse i Continuations.fs. leni og lenc er to måder man kan finde længden af en liste.
+De er også begge tail-recursive. 
+
+11.2.i
+Linje 18-23
+se vores besvarelse i Continuations.fs
+
+11.2.ii
+hvis vi kalder på funktionen med: revc xs (fun v -> v @ v) vil listen blive appended med sig selv?
+
+11.2.iii
+Continuations.fs linje 25-29
+
+11.3
+Continuations.fs linje 31-36
+
+11.4
+Continuations.fs 31-36
+
+11.8 
+icon.fs linje 158 og 161
+
+11.8.3 + 11.8.4
+Icon.fs linje 92 - 103
